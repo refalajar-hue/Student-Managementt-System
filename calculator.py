@@ -3,3 +3,4 @@ def add(a, b):
 
 result = add(15, 7)
 print(result)
+print("Calculator module loaded successfully")
